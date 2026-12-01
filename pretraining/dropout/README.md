@@ -1,7 +1,9 @@
 # Dropout
 
-Compare dropout rates in a two-block causal transformer. Train and evaluate on the final next-token target in each window.
+Train the causal transformer on a 1,000-document FineWeb sample. Apply dropout during training and report final-token loss on the held-out split.
 
-Open `exercise.ipynb` in Colab and run all cells. Leave `SMOKE` enabled for a short check or set it to `False` for a longer run.
+Open the notebook in Colab and run all cells. Use a GPU runtime.
 
-Exercise from Mike X Cohen's *A deep understanding of AI language model mechanisms*, Part 2.
+- [part2_pretrain_CCmodel5dropout_helper](part2_pretrain_CCmodel5dropout_helper.ipynb)
+
+Course helper from Mike X Cohen's *A deep understanding of AI language model mechanisms*, Part 2.

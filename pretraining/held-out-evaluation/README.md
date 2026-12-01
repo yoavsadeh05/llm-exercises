@@ -1,7 +1,9 @@
 # Held-out evaluation
 
-Train an embedding-and-linear next-token model on a contiguous training split of The Time Machine. Report loss on the separate held-out split.
+Train Model 1 on a contiguous split of The Time Machine. Plot token loss on the training and held-out splits and sample a continuation.
 
-Open `exercise.ipynb` in Colab and run all cells. Leave `SMOKE` enabled for a short check or set it to `False` for a longer run.
+Open the notebook in Colab and run all cells. Use a GPU runtime.
 
-Exercise from Mike X Cohen's *A deep understanding of AI language model mechanisms*, Part 2.
+- [part2_pretrain_CCmodel1test_helper](part2_pretrain_CCmodel1test_helper.ipynb)
+
+Course helper from Mike X Cohen's *A deep understanding of AI language model mechanisms*, Part 2.

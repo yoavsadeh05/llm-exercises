@@ -1,9 +1,9 @@
 # Optimizer comparison
 
-Fit a scalar to 5 with SGD, Adam, and AdamW. Compare a shared learning rate,
-optimizer-specific rates, and what happens when gradients accumulate.
+Compare SGD, Adam, and AdamW on a scalar squared-error objective with shared learning rates, different rates, and accumulated gradients.
 
-Open `comparison.ipynb` in Colab and run all cells. The notebook plots
-squared error and weight by step. A GPU is optional.
+Open the notebook in Colab and run all cells. A CPU runtime is sufficient.
 
-Exercise from Mike X Cohen's *A deep understanding of AI language model mechanisms*, Part 2.
+- [part2_pretrain_CCsgdVsAdams_helper](part2_pretrain_CCsgdVsAdams_helper.ipynb)
+
+Course helper from Mike X Cohen's *A deep understanding of AI language model mechanisms*, Part 2.

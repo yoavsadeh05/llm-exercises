@@ -1,7 +1,10 @@
 # BERT IMDb sentiment
 
-Train BERT on IMDb with frozen attention. Compare plain AdamW against gradient clipping and a linear learning-rate schedule on the same test examples.
+Fine-tune BERT on IMDb with frozen attention and embeddings. The second notebook adds gradient clipping and a learning-rate schedule.
 
-Open `exercise.ipynb` in Colab with a GPU runtime and run all cells. Leave `SMOKE` enabled for a short check or set it to `False` for a longer run.
+Open the notebook in Colab and run all cells. Use a GPU runtime.
 
-Exercise from Mike X Cohen's *A deep understanding of AI language model mechanisms*, Part 2.
+- [part2_finetune_CCbertClassifier_helper](part2_finetune_CCbertClassifier_helper.ipynb)
+- [part2_finetune_CCbertClipScheduler_helper](part2_finetune_CCbertClipScheduler_helper.ipynb)
+
+Course helper from Mike X Cohen's *A deep understanding of AI language model mechanisms*, Part 2.

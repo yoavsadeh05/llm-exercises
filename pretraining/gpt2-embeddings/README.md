@@ -1,7 +1,9 @@
 # GPT-2 embeddings
 
-Compare a next-token model with random embeddings against the same model with frozen GPT-2 embeddings on The Time Machine.
+Copy GPT-2 token embeddings into Model 1, freeze them, and train the output layer on The Time Machine. Plot training and test loss.
 
-Open `exercise.ipynb` in Colab and run all cells. Leave `SMOKE` enabled for a short check or set it to `False` for a longer run.
+Open the notebook in Colab and run all cells. Use a GPU runtime.
 
-Exercise from Mike X Cohen's *A deep understanding of AI language model mechanisms*, Part 2.
+- [part2_pretrain_CCmodel1withEmbeds_helper](part2_pretrain_CCmodel1withEmbeds_helper.ipynb)
+
+Course helper from Mike X Cohen's *A deep understanding of AI language model mechanisms*, Part 2.

@@ -1,10 +1,7 @@
 # LLM coursework
 
-Independent implementations of selected Part 2 exercises from Mike X Cohen's
+Completed Code Challenge helper notebooks for selected Part 2 exercises from Mike X Cohen's
 *A deep understanding of AI language model mechanisms*.
-
-All ten notebooks passed short execution checks on a Colab T4. The short
-runs check that the code executes. Use longer runs for experiment results.
 
 ## Pretraining
 

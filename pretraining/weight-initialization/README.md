@@ -1,7 +1,9 @@
 # Weight initialization
 
-Compare default, Xavier, and normal initialization for attention projections. Plot the projection-weight distributions over training.
+Initialize a causal transformer and track its attention projection weight distributions as it trains on Gulliver's Travels.
 
-Open `exercise.ipynb` in Colab and run all cells. Leave `SMOKE` enabled for a short check or set it to `False` for a longer run.
+Open the notebook in Colab and run all cells. Use a GPU runtime.
 
-Exercise from Mike X Cohen's *A deep understanding of AI language model mechanisms*, Part 2.
+- [part2_pretrain_CCmodel5weightInits_helper](part2_pretrain_CCmodel5weightInits_helper.ipynb)
+
+Course helper from Mike X Cohen's *A deep understanding of AI language model mechanisms*, Part 2.

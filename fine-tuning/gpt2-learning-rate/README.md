@@ -1,7 +1,9 @@
 # GPT-2 learning rate
 
-Fine-tune GPT-2 on Gulliver’s Travels at different learning rates. Compare held-out loss and the fraction of generated tokens in the training text’s top 100.
+Train GPT-2 on Gulliver's Travels at three learning rates. Plot training loss and the share of generated tokens among the corpus's 100 most common tokens.
 
-Open `exercise.ipynb` in Colab with a GPU runtime and run all cells. Leave `SMOKE` enabled for a short check or set it to `False` for a longer run.
+Open the notebook in Colab and run all cells. Use a GPU runtime.
 
-Exercise from Mike X Cohen's *A deep understanding of AI language model mechanisms*, Part 2.
+- [part2_finetune_CClearningRateGulliver_helper](part2_finetune_CClearningRateGulliver_helper.ipynb)
+
+Course helper from Mike X Cohen's *A deep understanding of AI language model mechanisms*, Part 2.
