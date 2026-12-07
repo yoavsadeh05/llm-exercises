@@ -3,6 +3,8 @@
 Completed Code Challenge helper notebooks for selected exercises from Mike X Cohen's
 *A deep understanding of AI language model mechanisms*.
 
+The reinforcement learning section contains a separate GSM8K experiment.
+
 ## Tokenization
 
 - [Byte-pair encoding](tokenization/byte-pair-encoding/)
@@ -30,3 +32,7 @@ Completed Code Challenge helper notebooks for selected exercises from Mike X Coh
 ## Instruction tuning
 
 - [GPT-2 Large](instruction-tuning/gpt2-large/)
+
+## Reinforcement learning
+
+- [GSM8K with Qwen2.5-1.5B, GRPO, and PPO](reinforcement-learning/gsm8k-grpo-ppo/)
