@@ -1,7 +1,16 @@
 # LLM coursework
 
-Completed Code Challenge helper notebooks for selected Part 2 exercises from Mike X Cohen's
+Completed Code Challenge helper notebooks for selected exercises from Mike X Cohen's
 *A deep understanding of AI language model mechanisms*.
+
+## Tokenization
+
+- [Byte-pair encoding](tokenization/byte-pair-encoding/)
+- [Token efficiency](tokenization/token-efficiency/)
+
+## Embeddings
+
+- [GPT-2 unembedding](embeddings/gpt2-unembedding/)
 
 ## Pretraining
 
