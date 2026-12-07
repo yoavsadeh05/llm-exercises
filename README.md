@@ -1,7 +1,7 @@
 # LLM coursework
 
 Completed Code Challenge helper notebooks for selected exercises from Mike X Cohen's
-*A deep understanding of AI language model mechanisms*.
+[*A deep understanding of AI language model mechanisms*](https://www.udemy.com/course/dullms_x/).
 
 The reinforcement learning section contains a separate GSM8K experiment.
 
